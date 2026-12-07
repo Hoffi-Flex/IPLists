@@ -90,9 +90,15 @@ def refresh(root):
             networks = {parse_cidr(prefix) for prefix in prefixes}
             if any(network.version != version for network in networks):
                 raise ValueError(f"{provider}: unexpected address family in IPv{version} list")
+            sorted_networks = sorted(networks)
             outputs[root / provider / f"ipv{version}.txt"] = "".join(
-                f"{network}\n" for network in sorted(networks)
+                f"{network}\n" for network in sorted_networks
             )
+            if version == 6:
+                outputs[root / provider / "ipv6-expanded.txt"] = "".join(
+                    f"{network.network_address.exploded}/{network.prefixlen}\n"
+                    for network in sorted_networks
+                )
 
     with tempfile.TemporaryDirectory(dir=root) as staging:
         for index, content in enumerate(outputs.values()):
