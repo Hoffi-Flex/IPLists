@@ -13,3 +13,7 @@ same CIDRs and are refreshed daily.
 | --- | --- | --- | --- |
 | Cloudflare | [ipv4.txt](cloudflare/ipv4.txt) | [ipv6.txt](cloudflare/ipv6.txt) | [ipv6-expanded.txt](cloudflare/ipv6-expanded.txt) |
 | Hetzner | [ipv4.txt](hetzner/ipv4.txt) | [ipv6.txt](hetzner/ipv6.txt) | [ipv6-expanded.txt](hetzner/ipv6-expanded.txt) |
+
+## Ad blocklists
+
+See the [blocklist index](blocklists/README.md) for all lists and numbered UniFi import files.

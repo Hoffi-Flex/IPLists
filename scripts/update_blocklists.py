@@ -10,16 +10,16 @@ from urllib.request import urlopen
 
 REGISTRY = "https://adguardteam.github.io/HostlistsRegistry/assets"
 LISTS = {
-    "adguard-dns-filter": 1,
-    "phishing-army": 18,
-    "oisd-small": 5,
-    "shadowwhisperer-malware": 42,
-    "phishing-url-blocklist": 30,
-    "hacked-malware-websites": 9,
-    "dandelion-sprout-anti-malware": 12,
-    "ublock-badware-risks": 50,
-    "urlhaus": 11,
-    "stalkerware-indicators": 31,
+    "adguard-dns-filter": (1, "AdGuard DNS filter"),
+    "phishing-army": (18, "Phishing Army"),
+    "oisd-small": (5, "OISD Blocklist Small"),
+    "shadowwhisperer-malware": (42, "ShadowWhisperer's Malware List"),
+    "phishing-url-blocklist": (30, "Phishing URL Blocklist (PhishTank and OpenPhish)"),
+    "hacked-malware-websites": (9, "The Big List of Hacked Malware Web Sites"),
+    "dandelion-sprout-anti-malware": (12, "Dandelion Sprout's Anti-Malware List"),
+    "ublock-badware-risks": (50, "uBlock₀ filters – Badware risks"),
+    "urlhaus": (11, "Malicious URL Blocklist (URLHaus)"),
+    "stalkerware-indicators": (31, "Stalkerware Indicators List"),
 }
 PART_SIZE = 100_000
 LABEL = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?")
@@ -103,19 +103,56 @@ def convert(contents):
     })
 
 
+README_INTRO = """# Ad blocklists
+
+These plain-text lists refresh daily at 05:17 UTC. Each file contains one
+domain per line. The exports omit complex AdGuard exceptions and conditional
+rules. UniFi determines how the entries match subdomains.
+
+In UniFi Network, create a Network List with type **Domain** and source
+**Dynamic**. Open a file below, copy its **Raw** URL into UniFi, then select
+**Import Now**. Use the resulting list as the destination of a block policy
+for the clients you want to filter. For oversized lists, create a separate
+Dynamic Network List for each numbered part and use all parts in your
+block policies. Each part contains at most 100,000 domains. Check the
+imported counts on your gateway.
+"""
+
+
+def render_readme(part_counts):
+    rows = [
+        "| List | Complete file | UniFi import | Upstream |",
+        "| --- | --- | --- | --- |",
+    ]
+    for slug, (filter_id, name) in LISTS.items():
+        complete = f"{slug}.txt"
+        links = ", ".join(
+            f"[Part {part}]({slug}-part-{part:02}.txt)"
+            for part in range(1, part_counts[slug] + 1)
+        ) or f"[Import]({complete})"
+        source = f"[Filter {filter_id}]({REGISTRY}/filter_{filter_id}.txt)"
+        rows.append(f"| {name} | [Complete]({complete}) | {links} | {source} |")
+    return README_INTRO + "\n" + "\n".join(rows) + "\n"
+
+
 def refresh(folder):
     with TemporaryDirectory(dir=folder.parent) as temp:
         staging = Path(temp)
-        for slug, filter_id in LISTS.items():
+        part_counts = {}
+        for slug, (filter_id, _) in LISTS.items():
             domains = convert(download(filter_id))
             if not domains:
                 raise ValueError(f"{slug}: feed returned no exportable domains")
             (staging / f"{slug}.txt").write_text("\n".join(domains) + "\n", encoding="ascii")
+            part_counts[slug] = 0
             if len(domains) > PART_SIZE:
                 for part, start in enumerate(range(0, len(domains), PART_SIZE), start=1):
+                    part_counts[slug] = part
                     content = "\n".join(domains[start:start + PART_SIZE]) + "\n"
                     (staging / f"{slug}-part-{part:02}.txt").write_text(content, encoding="ascii")
             print(f"{slug}: {len(domains)} domains")
+
+        (staging / "README.md").write_text(render_readme(part_counts), encoding="utf-8")
 
         folder.mkdir(exist_ok=True)
         generated = {path.name for path in staging.iterdir()}
