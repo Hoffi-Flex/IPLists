@@ -9,6 +9,7 @@ from urllib.request import urlopen
 
 
 REGISTRY = "https://adguardteam.github.io/HostlistsRegistry/assets"
+RAW_BLOCKLISTS = "https://raw.githubusercontent.com/Hoffi-Flex/IPLists/main/blocklists"
 LISTS = {
     "adguard-dns-filter": (1, "AdGuard DNS filter"),
     "phishing-army": (18, "Phishing Army"),
@@ -110,7 +111,7 @@ domain per line. The exports omit complex AdGuard exceptions and conditional
 rules. UniFi determines how the entries match subdomains.
 
 In UniFi Network, create a Network List with type **Domain** and source
-**Dynamic**. Open a file below, copy its **Raw** URL into UniFi, then select
+**Dynamic**. Copy a link address from the **UniFi import** column into UniFi, then select
 **Import Now**. Use the resulting list as the destination of a block policy
 for the clients you want to filter. For oversized lists, create a separate
 Dynamic Network List for each numbered part and use all parts in your
@@ -125,9 +126,9 @@ def render_readme(part_counts):
         "| --- | --- | --- | --- |",
     ]
     for slug, (filter_id, name) in LISTS.items():
-        complete = f"{slug}.txt"
+        complete = f"{RAW_BLOCKLISTS}/{slug}.txt"
         links = ", ".join(
-            f"[Part {part}]({slug}-part-{part:02}.txt)"
+            f"[Part {part}]({RAW_BLOCKLISTS}/{slug}-part-{part:02}.txt)"
             for part in range(1, part_counts[slug] + 1)
         ) or f"[Import]({complete})"
         source = f"[Filter {filter_id}]({REGISTRY}/filter_{filter_id}.txt)"
