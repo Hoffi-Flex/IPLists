@@ -1,4 +1,4 @@
-"""Publish plain-domain exports of the configured AdGuard registry feeds."""
+"""Publish plain-domain exports of the configured blocklist feeds."""
 
 from pathlib import Path
 import re
@@ -21,13 +21,28 @@ LISTS = {
     "ublock-badware-risks": (50, "uBlock₀ filters – Badware risks"),
     "urlhaus": (11, "Malicious URL Blocklist (URLHaus)"),
     "stalkerware-indicators": (31, "Stalkerware Indicators List"),
+    "adaway-default": (2, "AdAway Default Blocklist"),
+    "durablenapkin-scam": (10, "Scam Blocklist by DurableNapkin"),
+    "nocoin": (8, "NoCoin Filter List"),
+    "dandelion-sprout-game-console": (6, "Dandelion Sprout's Game Console Adblock List"),
+    "perflyst-smart-tv": (7, "Perflyst and Dandelion Sprout's Smart-TV Blocklist"),
+    "windowsspyblocker-spy": (23, "WindowsSpyBlocker – Hosts spy rules"),
+    "hagezi-anti-piracy": (
+        "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/anti.piracy.txt",
+        "Piracy Block",
+    ),
+    "celenity-lg-tv": ("https://badblock.celenity.dev/abp/lg.txt", "LG TV"),
+    "hagezi-samsung-tracker": (61, "HaGeZi's Samsung Tracker Blocklist"),
 }
 PART_SIZE = 100_000
 LABEL = re.compile(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?")
 
 
-def download(filter_id):
-    url = f"{REGISTRY}/filter_{filter_id}.txt"
+def source_url(source):
+    return f"{REGISTRY}/filter_{source}.txt" if isinstance(source, int) else source
+
+
+def download(url):
     for attempt in range(3):
         try:
             with urlopen(url, timeout=30) as response:
@@ -120,40 +135,42 @@ imported counts on your gateway.
 """
 
 
-def render_readme(part_counts):
+def render_readme(domain_counts):
     rows = [
-        "| List | Complete file | UniFi import | Upstream |",
-        "| --- | --- | --- | --- |",
+        "| List | Domains | Complete file | UniFi import | Upstream |",
+        "| --- | --- | --- | --- | --- |",
     ]
-    for slug, (filter_id, name) in LISTS.items():
+    for slug, (source, name) in LISTS.items():
+        count = domain_counts[slug]
+        part_count = (count + PART_SIZE - 1) // PART_SIZE if count > PART_SIZE else 0
         complete = f"{RAW_BLOCKLISTS}/{slug}.txt"
         links = ", ".join(
             f"[Part {part}]({RAW_BLOCKLISTS}/{slug}-part-{part:02}.txt)"
-            for part in range(1, part_counts[slug] + 1)
+            for part in range(1, part_count + 1)
         ) or f"[Import]({complete})"
-        source = f"[Filter {filter_id}]({REGISTRY}/filter_{filter_id}.txt)"
-        rows.append(f"| {name} | [Complete]({complete}) | {links} | {source} |")
+        source_label = f"Filter {source}" if isinstance(source, int) else "Source"
+        upstream = f"[{source_label}]({source_url(source)})"
+        rows.append(f"| {name} | {count:,} | [Complete]({complete}) | {links} | {upstream} |")
     return README_INTRO + "\n" + "\n".join(rows) + "\n"
 
 
 def refresh(folder):
     with TemporaryDirectory(dir=folder.parent) as temp:
         staging = Path(temp)
-        part_counts = {}
-        for slug, (filter_id, _) in LISTS.items():
-            domains = convert(download(filter_id))
+        domain_counts = {}
+        for slug, (source, _) in LISTS.items():
+            domains = convert(download(source_url(source)))
             if not domains:
                 raise ValueError(f"{slug}: feed returned no exportable domains")
             (staging / f"{slug}.txt").write_text("\n".join(domains) + "\n", encoding="ascii")
-            part_counts[slug] = 0
+            domain_counts[slug] = len(domains)
             if len(domains) > PART_SIZE:
                 for part, start in enumerate(range(0, len(domains), PART_SIZE), start=1):
-                    part_counts[slug] = part
                     content = "\n".join(domains[start:start + PART_SIZE]) + "\n"
                     (staging / f"{slug}-part-{part:02}.txt").write_text(content, encoding="ascii")
             print(f"{slug}: {len(domains)} domains")
 
-        (staging / "README.md").write_text(render_readme(part_counts), encoding="utf-8")
+        (staging / "README.md").write_text(render_readme(domain_counts), encoding="utf-8")
 
         folder.mkdir(exist_ok=True)
         generated = {path.name for path in staging.iterdir()}

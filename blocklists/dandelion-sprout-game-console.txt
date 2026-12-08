@@ -1,0 +1,12 @@
+adproxy.ndmdhs.com
+at.atwola.com
+mercury.dl.playstation.net
+nsx-e.np.dl.playstation.net
+nsx.np.dl.playstation.net
+nw-umwatson.events.data.microsoft.com
+rad.msn.com
+telemetry-cii.api.playstation.com
+telemetry-console.api.playstation.com
+telemetry.microsoft.com
+vortex-win.data.microsoft.com
+vortex.data.microsoft.com
