@@ -13,12 +13,11 @@
 1215a197.dlt961go.top
 123.ywxww.net
 132.red-81-42-249.staticip.rima-tde.net
+14-0-204-188.static.pccw-hkt.com
 156.233.235.86.nip.io
 1628394.xyz
 167-148-195-171.sslip.io
 1717.1000uc.com
-178.248.3.202.ll.sta.mana.pf
-179.248.3.202.ll.sta.mana.pf
 1810000000.xyz
 18tllktok.xyz
 195.178.110.200.sslip.io
@@ -44,6 +43,7 @@
 2glossy.com
 2goelectricity.cloud
 2homebrews.com
+2m3q3xmx33l3s.s3.ap-south-1.amazonaws.com
 2norn6o7s288t.s3.ap-south-1.amazonaws.com
 2qqqqq.oss-cn-hongkong.aliyuncs.com
 33841-28554.dchost.com
@@ -52,16 +52,21 @@
 3byy0j.oss-cn-beijing.aliyuncs.com
 3d4ebf0-54a1-4844-bd7a-709370159964.selectivewilled.cc
 3ni58y31u7dbod.s3.ap-south-1.amazonaws.com
+3t4y5jhtgr333.shop
 45.156.87.102.sslip.io
 48qi31o7wrj9i.s3.ap-south-1.amazonaws.com
+48t6yytvz9q8.s3.ap-south-1.amazonaws.com
 4b5ad122.jsdelivrnetnpm.pages.dev
 4flng-filedrive.sbs
 4k4iard.tupek.store
 4seasonsfloor.screenconnect.com
 5459-457c-fdff.tawnyfold.cc
+56l6vcgq49wzk3k.s3.ap-south-1.amazonaws.com
+5k88z26lrtlj74.s3.ap-south-1.amazonaws.com
 60aaf9c6.salamanderprocessing.pages.dev
 65512.cfd
 67clientofficial.shop
+69-165-75-105.sslip.io
 6ab746fb57212ca6e1e7b121.imgix.net
 6ae7d77987027fb6113ab10c.imgix.net
 6af3227a926b60443dfa4412.imgix.net
@@ -74,6 +79,7 @@
 77-239-124-172.sslip.io
 77-239-124-175.sslip.io
 79.43.175.22.nip.io
+7b06c9ayc75lbhns.s3.ap-south-1.amazonaws.com
 7jp96pkarbujcutq2tngx.ghfdreses2frsza.gt0431.com
 7lm4o3clvjc6.dragonriftplay.com
 80a6jnaz.basickantoor1.nl
@@ -84,6 +90,7 @@
 93.105.205.92.host.secureserver.net
 99-118-215-24.lightspeed.irvnca.sbcglobal.net
 99194034-96-20180108171507.webstarterz.com
+9axck8h16ons9o6b.s3.ap-south-1.amazonaws.com
 9d0be5e43042be826d3e5e2a880a311d.r2.cloudflarestorage.com
 9rsizwmzywbmv.s3.ap-south-1.amazonaws.com
 a.asdwq8.top
@@ -124,11 +131,13 @@ adcentral.com.mx
 adiyamancamkornis.com.tr
 admin.asszaax.online
 admin.byte.in.ua
+admin.gestroom.it
 admin.lolme.xyz
 adnanrahim.co
 adobe.glemustfall.com
 adscheckvetoke.com
 adsmanagertgo.click
+adsvertcheckcl.com
 adv.dailytechinsight.com
 aegic.top
 aetherius.live
@@ -208,6 +217,7 @@ argon-client.com
 armoniamiddleeast.ae
 artalivedesign.com
 artpdf.scienceontheweb.net
+as7z2xdctymx.s3.ap-south-1.amazonaws.com
 ascomsecurity.com.au
 asmcvx0vb99ldo.s3.ap-south-1.amazonaws.com
 asniqdkw.com
@@ -286,6 +296,7 @@ bettercraftmods.com
 betterdisplay.dev
 beyondpilot.com
 bhenchod.rabinda-sarobar.online
+bhvlcy7t3ayyfpu.s3.ap-south-1.amazonaws.com
 bikm1.hypstock.info
 bikm2.hypstock.info
 bikm3.hypstock.info
@@ -309,11 +320,13 @@ blaxllantas.com
 blaze-x.com
 blessdayservices.org
 blinuxshell.ir
+blit.co.za
 blogs.sokun.jp
 blood-soft.com
 bloodcheat.com
 bloom-88.com
 bloombertrading.com
+bloxtool.icu
 bloxtool.lat
 blue07.tattoo
 blueskycheat.com
@@ -328,6 +341,7 @@ boitim.oss-eu-west-2.aliyuncs.com
 bold-surf-424f.abdullahscofield34.workers.dev
 bonboncraft.com
 book.rollingvideogames.com
+bookchins.com
 boost-19.com
 boost-90.com
 boost56.gerhodd.com
@@ -389,6 +403,7 @@ cargo-passion.com
 casapepepuertosherry.es
 casasmediterraneas.com
 cassiteritecashel.info
+castroycontadores.com
 cat.dashabi.in
 cat.xiaojiji.nl
 cat.xiaoshabi.nl
@@ -496,7 +511,6 @@ clubdetiroelpicarcho.com
 cmcfd.cfd
 cmir.mx
 cmp4.top
-cn.devglobal.biz
 cn.unionlever.com
 cocuktekstil.com
 code.gerhodd.com
@@ -530,7 +544,6 @@ crazywickedaddiction.com
 crhhmd.top
 crm.dline.com.tr
 crm.lanhsin.eu
-crmocv.ru
 croco.cx
 crojam.com
 cryp8.s3.us-east-2.amazonaws.com
@@ -560,6 +573,7 @@ d2logistics.screenconnect.com
 d3cciiowg5l3jx.cloudfront.net
 d78aab4760-db52-74aaa652cd4f.embergrab.cc
 da7wg.realtimefuturedev.buzz
+daftarhubdukcapil.com
 damiancollier.com
 dao1an8ingei2dinnnpgqa7k564nf3q81.oast.live
 darkroute.mypi.co
@@ -634,6 +648,7 @@ dl.recallia.io
 dl.rmail.icu
 dl.systemflowtech.net
 dl72.gerhodd.com
+dl7ap6s51t74grb.s3.ap-south-1.amazonaws.com
 dleoxp.tos-cn-beijing.volces.com
 dlied6.bytes.tcdnos.com
 dlied6.yz.tcdnos.com
@@ -719,6 +734,7 @@ drgenov.com
 drift.gerhodd.com
 drift94.gerhodd.com
 driftvps.site
+dro.pm
 drop.example
 drop47.tattoo
 dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com
@@ -781,6 +797,7 @@ einzigartigfrei.de
 ela-bo.com
 elderly-turquoise-hare.myfilebase.com
 electri.billregulator.com
+electrum-app.com
 elev.mcgrorys.top
 elisans.novayonetim.com
 elitecheatsx.live
@@ -843,6 +860,7 @@ falsetry.com
 familyaddons.com
 familyaddons.org
 farmhelper.org
+farmhelpersb.com
 farmutils.com
 fast.gerhodd.com
 fast69.gerhodd.com
@@ -859,7 +877,6 @@ fcmelle.de
 fd.v2downf.shop
 fd2.eu
 fdghertherthrthertherthert.shop
-fdstat.vip
 fe29jf323.kesug.com
 featherswallet.net
 featherwallet.com
@@ -875,7 +892,6 @@ ficus.in
 fil.immortales.life
 file-installer.cc
 file-loader.sbs
-file.blackint3.com
 file.celciuscreditor.com
 file.uhsea.com
 filegoat.s3.de.io.cloud.ovh.net
@@ -921,7 +937,6 @@ fmrio.com
 for-what-u-check-it-bro.lol
 forge-copper.com
 forge-ridge.com
-forgewillow.com
 forspeed.onlinedown.net
 fotoschop.cl
 foxxdentalpbx.mtechli.com
@@ -953,6 +968,7 @@ funrat.co
 furinaraw.tech
 fussionmd.com
 fuzerom.cfd
+fv5-4.files.fm
 fz.tiansys.cn
 fzsapvpslhme8j.s3.ap-south-1.amazonaws.com
 g5newadh2fu6jtsb.s3.ap-south-1.amazonaws.com
@@ -971,10 +987,8 @@ geaix.com
 geek-yellow.cc
 geminiastrosite.pages.dev
 genovaorobotic.com
-genovaw.com
 geoxsecurity.ro
 gestordeconfort.com
-gestroom.it
 get-auvorax.cyou
 get.activiated.win
 get.gerhodd.com
@@ -1035,6 +1049,7 @@ growgreenhorizons.com
 growthpoint.co.tz
 grupocaprem.com
 gskill.cfd
+gta6pc.app
 gta6pcedition.com
 gtdsgjewouewshdgywbzbdsje.s3.us-east-2.amazonaws.com
 gtm.aryzap.com
@@ -1125,6 +1140,7 @@ hponline.run.place
 hpp.duxlip.icu
 hrgewrws.cc
 hskstrading.com
+htdentshop.com
 hub.gerhodd.com
 humaneanimalpartner.screenconnect.com
 huzz-client.com
@@ -1195,7 +1211,6 @@ j7tracker.gb.net
 jagexlauncher.net
 java.omsules.life
 javb.omsules.life
-jawaratekno.com
 jcsncorp.screenconnect.com
 jd-forever.com
 jdaram.com
@@ -1233,6 +1248,7 @@ kekman.space
 kernelapi.cfd
 kernelops.pro
 kernelscv.cfd
+key-release.sbs
 keyhole-tunnel.sbs
 kg8wvmar.stevenheyman.com
 khavar.com
@@ -1265,6 +1281,7 @@ korexnode.xyz
 kpcdn.hyperfx.info
 kplks.hypstok.info
 kplkss.hypstok.info
+kramersmarionnettes.com
 krause-fahrzeuge.de
 kreuz-halbmeil.de
 krolkon.xyz
@@ -1317,6 +1334,7 @@ leiflund.com
 leindisncieamrocea-1341831283.cos.sa-saopaulo.myqcloud.com
 leisureconnecting.com
 lemonbalmstele.net
+lendex.ru
 lepafonso.bz
 letsupconfig.sbs
 lianagomes.com.br
@@ -1480,6 +1498,7 @@ mparivahanchallan.org
 mparivahanchallan0001.duckdns.org
 mparivahangovt.org
 mparivahannextgenm.org
+mparivahannxtgen-mm.net
 mparivahannxtgen.org
 mparivahanviewdash.digital
 mparivahna.duckdns.org
@@ -1502,6 +1521,7 @@ multiroblox.cc
 multiroblox.co
 multiroblox.my
 multiroblx.com
+multiroblx.xyz
 muniebiz.com
 munihuacho.gob.pe
 mwpbajfkkrozdtwazwzk.supabase.co
@@ -1515,6 +1535,7 @@ n.uguu.se
 n.vs108.com
 n3ws.net
 namaacont.com
+namagil.com
 nameless-haze-32f6.karenhryannie.workers.dev
 namuvpn.com
 naomiwellness.screenconnect.com
@@ -1567,6 +1588,7 @@ nkrnl.cfd
 nm-lipsflowers.rest
 nn.mcgrorys.top
 noamaddons.com
+noamskyblock.com
 nobleprotect.net
 node-status-sync.net
 node.elloryai.com
@@ -1578,11 +1600,14 @@ nossl.segfault.net
 nota-fical-online.lat
 notarat.anouarbekhouche5.workers.dev
 notbak.com
+notenoughupdate.net
 nova-75.com
 nova-cheats.net
 nova-client.com
 nova-client.st
+nova.defilipimatrix.lol
 nova.gerhodd.com
+nova.insulariscache.lol
 novagames.cc
 novasms.com.mx
 novrixs.info
@@ -1610,6 +1635,7 @@ octoberfp.eastus.cloudapp.azure.com
 odinclient.com
 odinclient.net
 odinclient.st
+odinmod.net
 odinmod.org
 oedturk.com
 oeirn.top
@@ -1651,7 +1677,6 @@ openrouter.srv-auth-dlt-msh.in.net
 opensolutions.sbs
 oper.atlas101.us.kg
 opsec-mod.com
-opsecmod.st
 orbitlinux.org
 orbitvps.shop
 orexports.com
@@ -1664,6 +1689,7 @@ orion83.gerhodd.com
 ornm.top
 osbot.net
 osmb.net
+oss-asdhiuhnsdwudsad.com
 oss.sky678.cc
 otkrytkadnya.ru
 ourbeam.tv
@@ -1688,6 +1714,7 @@ paradox924x.pages.dev
 paradoxclient.xyz
 parallelchain-labs.com
 pardu.pages.dev
+pasta-rada.ch
 patricstoremegans2.com
 pay.aqiu6.com
 payap.ir
@@ -1717,6 +1744,7 @@ pingl.vip
 pins-talks-towns-yes.trycloudflare.com
 pixel.gerhodd.com
 pixel94.gerhodd.com
+pizzaclient.org
 pjsn.hi2.ro
 pk.9winchamp.com
 pkgsetup.cc
@@ -1725,6 +1753,7 @@ plain-wnam-prod-public.komododecks.com
 play.gerhodd.com
 play30.gerhodd.com
 playuno.me
+pleasecloud.oss-ap-southeast-7.aliyuncs.com
 plf7x.valci.store
 plikai.com
 plochcarsportsball.top
@@ -1735,6 +1764,8 @@ pngup.com
 pointtohealth.com
 pokegard.com
 polar.moe
+polarclient.net
+polarclient.sbs
 pole-mother-visiting-trinity.trycloudflare.com
 policysync.pro
 polinex-client.com
@@ -1760,7 +1791,6 @@ press98.com
 prestige-client.live
 prestige-client.lovable.app
 prestigeclient.net
-prestigeclient.st
 prestigeclient.xyz
 previewdocreview.cc
 prg.kantales.life
@@ -1839,6 +1869,7 @@ pub-e33c72ad3ac74028914da0187313eeb3.r2.dev
 pub-e4396ac9c01344db998f3a97ab6a8226.r2.dev
 pub-ec081eb0fab74385a17d8d77afeeda3b.r2.dev
 pub-ecb7161ffc7a4a67bdd8761583e21d16.r2.dev
+pub-eedcaed43b4c45dabdb2f4ec6919b215.r2.dev
 pub-ef44c35b13984ebc836b5bb28bb93c95.r2.dev
 pub-f6745cf8efe14679acfbe49bedff70af.r2.dev
 pub-f9f2f77b53d14531ba49bd6d0bd18740.r2.dev
@@ -1891,11 +1922,13 @@ ralph-schinagl.com
 ramirex.ro
 raster15.com
 ratsafety.com
+raveparty.tv
 ray-id-v3.com
 razao.pt
 rbxaimbot.com
 rbxhub.app
 rbxhub.pro
+rbxlock.pro
 rbxmulti.at
 rbxmulti.club
 rbxmulti.co
@@ -1908,6 +1941,7 @@ rbxnexus.pro
 rbxo.net
 rbxshade.com
 rbxtensions.com
+rbxtool.lat
 rbxtool.me
 rbxtools.to
 rd7sroovbhpj.epicraidplay.com
@@ -1972,11 +2006,15 @@ robrunexp.pro
 rockymountainstoneart.screenconnect.com
 roclone.com
 rolabs.pro
+rolabs.top
 romeopirlanta.com
 rominvestitor.com
 romulti.app
 romulti.me
+romulti.net
+roshade-download.icu
 roshade.app
+roshade.to
 roshadedownload.icu
 roshadedownloader.icu
 roshaders.cc
@@ -2018,7 +2056,6 @@ samrathalcabs.com
 samul.elblag.pl
 sandiegomobiletire.com
 sandybeachesandsunsets.com
-sanghyun.nfile.net
 sanpaul.ae
 santaclaracountyproperties.com
 sasa2.fixiow.icu
@@ -2045,6 +2082,7 @@ screenconnect.pro
 scribblebubblebibi.top
 script-six-tawny.vercel.app
 sdghdfghsdret32q4t23agfsd.xyz
+sdnau254.com
 sear-baustoffe.de
 sear-metall.de
 sear-recycling.de
@@ -2060,6 +2098,7 @@ secure.eicar.org
 securefileproof.date
 security-analyze.ltd
 sedrezltd.best
+seed1.xyzandthehomebois.com
 seguranca.versionnova.site
 seitech.ir
 seitinloelinsa.com
@@ -2129,20 +2168,25 @@ skyblock-addons.org
 skyblock-extras.org
 skyblock-qol.com
 skyblockaddons.org
+skyblockautoslayer.com
 skyblocker.me
 skyblocker.st
+skyblockermod.net
 skyblockextras.org
+skyblockop.site
+skyblockoverhaul.org
 skyblockprofileviewer.com
+skyblockriftmod.com
 skyblockrpc.com
 skyhanni.dev
 skyhanni.me
 skyhanni.st
-skymoders.top
 skymods.download
 skymods.top
 skynetwork.lat
 skyocean.lol
 skyocean.org
+skyoceanmod.com
 skyvault.fun
 skyvault.help
 slatebetweenguide.github.io
@@ -2152,7 +2196,6 @@ smthemebazar.com
 soft-place.top
 soft-queen-7e9a.maggiejonhson23.workers.dev
 soft.110route.com
-soft.wsyhn.com
 softbank126023203236.bbtec.net
 softdl.360tpcdn.com
 softdl2.360tpcdn.com
@@ -2186,6 +2229,7 @@ spartensgame.pages.dev
 specapi.icu
 spielefrosch.de
 spitandmalachite.com
+splice.wtf
 spook.cat
 spot.gerhodd.com
 sqpengg.com
@@ -2219,6 +2263,7 @@ stdown.dinju.com
 steelseries.zendesk.com
 steelstanleystaystrong.top
 stella.grihemiaziarirubiav.com
+stellaspicy.com
 stellaspicy.org
 stg1l.hyperfx.info
 stg3h.hyperfx.info
@@ -2266,6 +2311,7 @@ svirtual.sanviatorperu.edu.pe
 swapshome.com
 swatting.wiki
 swervimgbackj.top
+swiftfusion.tech
 swiftonyx16.com
 swingerwives.com
 sx.mcgrorys.top
@@ -2287,17 +2333,16 @@ tangible-drink.surge.sh
 tanscarattorneys.co.tz
 tapestryoftruth.com
 tartaklegnica.pl
-taunahi.client.farm
 taunahi.sbs
 taunahi.st
 taunahi.us
+taunahiclient.org
 tax.eatleanbeans.com
 taxauditie.com
 tb.mm298.top
 tdfhdser-1433552157.cos.ap-hongkong.myqcloud.com
 teambounder.com
 teamfreightdk.com
-techbud.ro
 techsequire.com
 tecpasco.com
 tecunonline.com
@@ -2309,6 +2354,7 @@ tenis-team-km.com
 tensealservices.com
 termoglas.ba
 test-setting.online
+test.lbcdelivery.com
 test.testcoming.xyz
 tetris-supdate.xyz
 tfip87.at
@@ -2330,6 +2376,7 @@ threedrows.net
 threejrev.com
 tiacreation.club
 tide65.tattoo
+tihzr8ij9z0dcfoz.s3.ap-south-1.amazonaws.com
 tip83.at
 tip85.at
 tip87.at
@@ -2362,6 +2409,7 @@ tophelmetcams.com
 topkitss.icu
 torurr.click
 totemstudios.xyz
+tpp.om-stock.com
 trabzonmegareklamllc.shop
 trail-99.com
 transformbridge.pro
@@ -2399,6 +2447,7 @@ tutpaste.com
 tvel.mcgrorys.top
 tw.fixlow.shop
 tw.mcgrorys.top
+twbas0kf4dbuys.s3.ap-south-1.amazonaws.com
 tweakz-dream-launcher.lovable.app
 twejamaica.org
 twenlesx.fixlow.shop
@@ -2414,6 +2463,7 @@ u.pone.rs
 uasputnik.com
 uber-joeleasing.de
 udn48vb.com
+ue31722etg9n0f0p.s3.ap-northeast-1.amazonaws.com
 ukrainian-queens.com
 unby6r.oss-cn-beijing.aliyuncs.com
 union.macoms.la
@@ -2497,6 +2547,7 @@ virtual-video-session.com
 visam.info
 vizyonuniversitesi.com.tr
 vizyonuniversitesi.web.tr
+vodkalauncher.com
 vogi44tbxx193n2.s3.ap-south-1.amazonaws.com
 voidgame.ink
 vorza.top
@@ -2518,6 +2569,7 @@ watt-n8n.duckdns.org
 wda.messag.life
 wearsilent.com
 web-managerautomationsetup.es
+web67.top
 webenvysolutions.com
 webpagehelp.online
 webrezpro.me
@@ -2600,6 +2652,7 @@ xjtvvn28k7bb7jsx.s3.ap-south-1.amazonaws.com
 xn--h6qpop2cq9nl9c.pages.dev
 xn--on3b15m2lco2u.com
 xn--yh4bx88a.com
+xoghlgkw09rx.s3.ap-south-1.amazonaws.com
 xorados.com
 xorvanta-mvp.vercel.app
 xsealslogisticsltd.com
@@ -2639,7 +2692,6 @@ zenithsgroupadvisor.com
 zensoft.transfernow.net
 zhigao5191.com
 zhikey.com
-zhostz.com
 zidongdazi.pages.dev
 ziio.oss-ap-southeast-1.aliyuncs.com
 zimzar.site
