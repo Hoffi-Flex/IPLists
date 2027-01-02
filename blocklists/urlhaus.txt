@@ -69,6 +69,7 @@
 3t4y5jhtgr333.shop
 3tegd8sdrrzqa0.s3.ap-southeast-1.amazonaws.com
 3tmi0o3zg9bq.s3.ap-northeast-1.amazonaws.com
+3zhy1ufwjmm48r.s3.ap-south-1.amazonaws.com
 4232323.com
 45.156.87.102.sslip.io
 45.61.178.110.sslip.io
@@ -210,7 +211,6 @@ allegro.wicreset.pl
 allendostmen.com
 allergenqr.co.uk
 allgamerunengine.com
-allowcsxan2.site
 alotic.net
 alpha.gerhodd.com
 alphaprod.s3.amazonaws.com
@@ -223,7 +223,6 @@ android-apk.b-cdn.net
 anibusclientpro.netlify.app
 animearbventures.bond
 animetrafficconsult.bond
-annadegismen.com
 anthonyspizzeriainc.com
 anthropic-claude-codex-review-mastra-copilot-gemini-refactor.surge.sh
 antibotchecker.pro
@@ -297,6 +296,7 @@ atomicpanel.duckdns.org
 atomicplanets.cc
 attach.66rpg.com
 attach.mail.daum.net
+audicontadores.com
 audtfnaurth.com.es
 auntieschaikhana.co.uk
 aurora-cooked.netlify.app
@@ -305,6 +305,7 @@ authguild.net
 autohaus-bender.de
 autohaus-neumann24.de
 autoimmunedisease-healingyourbody.com
+automobile-bk.de
 avalonmc.fun
 avidhosting.uk
 aws-edge-10273753.io
@@ -323,7 +324,6 @@ b1a4ff1255d9.blob.upstash.io
 b51f3a2a.lazyrabbit.pages.dev
 b5dnj34ghj4q.s3.ap-south-1.amazonaws.com
 ba4l3cgmle52.chunhuawuduhtd.com
-babaszepsegverseny.hu
 backupallfresh2030.com
 backupso.com
 badmonner.s.gy
@@ -458,6 +458,7 @@ burmaldax.com
 burmaldax.lol
 bvmatqnam.com.vn
 byte.gerhodd.com
+bz1nnf0s66k7.youranjushgds.com
 c--617b5f35-a107-4800-9047-a429934c0483-prod.lovable.cloud
 c-f-u.com
 c.tvbox2.org
@@ -526,7 +527,6 @@ cdn.146-190-27-51.sslip.io
 cdn.876553.xyz
 cdn.coredelivr.com
 cdn.etbs.store
-cdn.file6.goodid.com
 cdn.gomlab.com
 cdn.hypstock.info
 cdn.monther.life
@@ -571,13 +571,11 @@ checkinidadd.com
 checkout.bloamnu.shop
 cheetoclient.com
 cheetoclient.org
-chekcms432.cc
 cheminees-philippe45.com
 chenwangqiao.com
 cherry7.tattoo
 chhp.ekkere.icu
 chi.or.kr
-chibomaydan.devs.surf
 chilymove.net
 chiptune.com
 chisel60.com
@@ -592,6 +590,7 @@ ckdf.hypstok.info
 ckdg.hypstok.info
 ckdh.hypstok.info
 clarkstonfamilydental.screenconnect.com
+class1004.dothome.co.kr
 claude-agent-kit.surge.sh
 claude-flare-verification.vercel.app
 cleardocumentdesk.site
@@ -654,7 +653,6 @@ crackedclients.com
 crackedclients.online
 crackedclientsnet.netlify.app
 crazywickedaddiction.com
-cresvin.com
 crhhmd.top
 crisppoint6425.vercel.app
 crm.dline.com.tr
@@ -665,7 +663,6 @@ crystalclient.org
 crystalpvp.ru
 crystalpvpclient.com
 crytwk.top
-cs.go.kg
 cs2-gift.com
 cs2xexternal.com
 csgroup.host
@@ -679,6 +676,7 @@ cutecraft.shop
 cutting-edge.in
 cuyarts.com.pe
 cyber.gerhodd.com
+cybersecurity.onlinetm.digital
 cyleryon.com
 cynthia-haynes.com
 czarnolandia.world
@@ -762,7 +760,7 @@ dist-cdn.net
 distnode.biz
 divinex.to
 dklak.cam
-dl.1003b.56a.com
+dl.2345.com
 dl.ashveil.org
 dl.atlas101.us.kg
 dl.bloodfoga.xyz
@@ -807,7 +805,6 @@ donutclient.de
 donutclient.top
 donutclients.cc
 donutclients.lol
-donutclients.org
 donutclients.space
 donutclients.st
 donutclients.top
@@ -817,7 +814,6 @@ donutclientz.netlify.app
 donutdupe.com
 donutdupe.org
 donutsmp-clients.xyz
-donutsmp-mod.github.io
 donutsmpclient.com
 donutsmpclient.net
 donutsmpclients.store
@@ -832,7 +828,6 @@ dothebest.store
 doualas.club
 down.fwqlt.com
 down.pcclear.com
-down.qqfarmer.com.cn
 down.ruanmei.com
 down.stellarcedar.live
 down10d.zol.com.cn
@@ -934,7 +929,6 @@ efalondon.com
 efhiwogvjd.com
 efn.lol
 ei3z1n2ca2kc.s3.ap-south-1.amazonaws.com
-eidoss.mx
 eidows.com
 einzigartigfrei.de
 ela-bo.com
@@ -950,6 +944,7 @@ elzarbx.pro
 embalageral.hospedagemdesites.ws
 embedone.com
 emmacustomrifles.com
+emoto.mk
 empergr.qpon
 emphasis-friday-even-administrator.trycloudflare.com
 empty-violet-63e1.maskify.workers.dev
@@ -959,10 +954,8 @@ entropyclient.net
 eo3wuo9z334anlh.m.pipedream.net
 epanpano.com
 epibenie.dz
-epic.edu.gt
 epsilonau.shop-theeloncode.com
 epstexsecutor.com
-ergotherapeia-kalamata.gr
 ern-register.de
 ern-system.de
 es1oop5eirm15.s3.ap-south-1.amazonaws.com
@@ -1028,6 +1021,7 @@ feishu01.tos-cn-beijing.volces.com
 fern46.com
 feroxtechnologies.solutions
 ferzidmentol.com
+fff4ff.duckdns.org
 ffokikll.cliudbet.com
 ffs-downloads.pages.dev
 fgbvtrewsd09879809.eu.cc
@@ -1256,7 +1250,6 @@ hellabooters.serveminecraft.net
 help.windows64.men
 heretexem.lat
 hermosa-pizza-lyon.com
-hewadexchange.com
 heybich.duckdns.org
 hfm-qnyxrf78xc1i0k.cfd
 hgftuhfugefrkypkpadj.supabase.co
@@ -1273,7 +1266,6 @@ hitstation.nl
 hivedeck-x4163.pages.dev
 hll912-1484535448.cos.ap-hongkong.myqcloud.com
 hn-kipor.com
-hnjgdl.geps.glodon.com
 hoadeptuoi.com
 hobobot.net
 holimain.online
@@ -1317,6 +1309,7 @@ hub.gerhodd.com
 humaneanimalpartner.screenconnect.com
 hun-gv.cyou
 huzz-client.com
+hvknenzh7dp1idp1.s3.ap-south-1.amazonaws.com
 hya.codedevfuture.buzz
 hylrukrxwfwbooknmtyx.supabase.co
 hyp.hyperseqk.icu
@@ -1374,11 +1367,13 @@ inkember2.com
 ins-team-review-tl.team
 install.protected.net
 installs78.tools
+intelli-sys.co.zw
 intelligradeeducation.vicentecisnerospub.com
 internetlouisiana.com
 internetmissouri.com
 invite-track.top
 invmove.com
+iocqxjf3057kb.s3.ap-south-1.amazonaws.com
 ioknet.kehma.online
 ios.qnios.cn
 ios88.my
@@ -1472,6 +1467,7 @@ koreanuniversal.com
 kpcdn.hyperfx.info
 kplks.hypstok.info
 kplkss.hypstok.info
+kr1n92qvh5iwrcqb.s3.ap-south-1.amazonaws.com
 kramersmarionnettes.com
 krause-fahrzeuge.de
 kreuz-halbmeil.de
@@ -1482,7 +1478,6 @@ krypton-client.live
 krypton-client.lol
 kryptonclient-cracked.com
 kryptonclientcrack.lovable.app
-kryptonclientplus.lovable.app
 kryptonclients.com
 kryptonhub.netlify.app
 kryptonofficial.org
@@ -1563,7 +1558,6 @@ lmj3tc24hfsp0egh.s3.ap-northeast-1.amazonaws.com
 load-reservationerror8247.com
 loader2-4.github.io
 loadnode.cc
-loanoffer.co.in
 loayardes.cc
 local-update.com
 locservice.short.gy
@@ -1576,6 +1570,7 @@ loprb.pro
 lorelion.cloud
 loty.website
 loveher.dpdns.org
+lqkoqsw8nudug.s3.ap-south-1.amazonaws.com
 lsmdngnakjbgazxv.com
 lucas.cptz.wtf
 lucky-shadow-703a.modpages.workers.dev
@@ -1630,10 +1625,8 @@ mail1.mycollege.com.my
 maildeveloper.site
 mailservicesgroup.org
 mailto-carmen-connected-paying.trycloudflare.com
-main.lahoreshoes.com
 maltavps.online
 malupieng.com.br
-mamabearcoffee.com
 mangatrafficgroup.bond
 manmenduster.online
 maple30.com
@@ -1659,9 +1652,7 @@ meadow-onyx.com
 measuring-highlight-weeks-close.trycloudflare.com
 mebel-leningradka.ru
 medianews.dothome.co.kr
-medica-me.com
 medises.co.kr
-medlinelab.com
 meeeinvite.info
 mega-basterd-files.site
 melatibiru.win
@@ -1741,6 +1732,8 @@ mparivahan-india.netlify.app
 mparivahan-nextgen-m.org
 mparivahan-nextgen.netlify.app
 mparivahan-nextgen.org
+mparivahan-nextgen.pages.dev
+mparivahan-nx1gen.duckdns.org
 mparivahan-nx1gen.org
 mparivahan-nxtgen.org
 mparivahan-nxtgen10.org
@@ -1935,6 +1928,7 @@ okhan.net
 okieprint.screenconnect.com
 oknoplastik.sk
 okp.dailytechinsight.com
+old.bullydog.com
 old.umcl.us
 oldisgoldgameis.com
 olyqhjdlxx9ia9iq.s3.ap-south-1.amazonaws.com
@@ -2008,7 +2002,6 @@ parallelchain-labs.com
 pardu.pages.dev
 pariwahan-echallan.pages.dev
 patricstoremegans2.com
-pawn-shop.trustzonecam.com
 pay.aqiu6.com
 payap.ir
 payload.medusa-security.cc
@@ -2075,7 +2068,6 @@ polinexclient.sbs
 polyaris-beta.com
 ponyvps.online
 portal.stopcapelligrigi.com
-pos.nittosupport.ca
 posicionamientonatural.es
 post-49.com
 postelnini.mk
@@ -2185,8 +2177,10 @@ qbd.fillall.life
 qiniuyunxz.yxflzs.com
 qishuiapp.com
 qofnend.bpbxter.com
+qpp8g13h3gn2.s3.ap-south-1.amazonaws.com
 qpwot.cfd
 qq.kipsharijan.cfd
+qqoybf7rxvb2f.s3.ap-south-1.amazonaws.com
 qqqwww2222222.tos-cn-shanghai.volces.com
 qqwwaa.tos-cn-hongkong.volces.com
 qsk.renwr.life
@@ -2202,6 +2196,7 @@ quickqxx64.oss-cn-chengdu.aliyuncs.com
 quickrun31.cc
 quiclkq.com
 quiet-cell-48b7.richget66666.workers.dev
+quietecho.b-cdn.net
 quill-95.com
 quillchant14.com
 qwe.santa-clara-1.storage.gcore.dev
@@ -2223,7 +2218,6 @@ ramirex.ro
 randmgroup.co.za
 rare-olives-live-vc6t.loca.lt
 raster15.com
-rathodsoftware.in
 ratsafety.com
 raveparty.tv
 ray-id-v3.com
@@ -2455,6 +2449,7 @@ semencepourlavie.org
 seo-audit-pro.surge.sh
 seohumanoid.com
 sep.dailytechinsight.com
+seputartuban.com
 seraitsgame.pages.dev
 sert-info.icu
 server.toeicswt.co.kr
@@ -2513,7 +2508,6 @@ site.vietnam852.com
 situation-significance-replace-coral.trycloudflare.com
 situations-clarity-pill-preceding.trycloudflare.com
 sivemss.fixlow.shop
-sivritepeinsaat.com
 sk-comtel.com
 skcrss.icu
 skidrise.dns.army
@@ -2602,7 +2596,6 @@ spook.cat
 spot.gerhodd.com
 sprucewillow17.com
 sqpengg.com
-srrealestate.techzonecam.com
 srsorvete.com.br
 srv-7c1e2a.duckdns.org
 ssh-node.hrtb.wreath.website
@@ -2626,7 +2619,6 @@ static.3001.net
 static.ilclock.com
 static.startcode.cyou
 static.tnkjmec.com
-static.topxgun.com
 static.youdm.cn
 statist.site
 status.calis.exchange
@@ -2667,7 +2659,6 @@ studio-cf.com
 studiogagnegagne.screenconnect.com
 studiogioeli.it
 studiologosstp.it
-sudariocontabilidade.com.br
 sugarfreedcup.co.za
 sugarfreedcupcake.co.za
 sulishibank.xyz
@@ -2707,7 +2698,6 @@ systhub.top
 t-trustresnew.com
 t9.systha.top
 ta6d097emn2t.s3.ap-south-1.amazonaws.com
-tabak.hr
 tangible-drink.surge.sh
 tanscarattorneys.co.tz
 tapestryoftruth.com
@@ -2797,7 +2787,6 @@ torurr.click
 toscana-fascicolosanitarioelettronico.online
 totemstudios.xyz
 toto1.oss-cn-hongkong.aliyuncs.com
-tp2.5ee.mytemp.website
 tpp.om-stock.com
 tqepdr4bmsy0l3ui.s3.ap-south-1.amazonaws.com
 trail-99.com
@@ -2848,6 +2837,7 @@ twejamaica.org
 twenlesx.fixlow.shop
 twentytwen.fixlow.shop
 twitch.tj
+twu-hwt.org
 txp.fixlow.shop
 txt.fixlow.shop
 txxt.fixlow.shop
@@ -2917,6 +2907,7 @@ userhubaccount.com
 utparral.edu.mx
 uu.bais66993.com
 uu.v2raynapps.com.cn
+uzze7wmycyzi6a0e.s3.ap-south-1.amazonaws.com
 v-w-v.com
 v0fmd5yhpiuthx23.s3.ap-south-1.amazonaws.com
 v120733.dpvps.com.au
@@ -3076,6 +3067,7 @@ wppluginindex.com
 wqrn59d.com
 wrightwaysocial.screenconnect.com
 wsdku.tronim.vip
+wshefksb174qs.s3.ap-south-1.amazonaws.com
 wugan.jdguoji.net
 wuntred.com
 wurstclient.org
@@ -3087,6 +3079,7 @@ www-featherwallet.org
 www999999asgasg-1327129302.cos.ap-chengdu.myqcloud.com
 www999999safagqwhg-1327129302.cos.ap-chengdu.myqcloud.com
 wwwiiisss.oss-ap-northeast-1.aliyuncs.com
+wxw3el7lhywf.s3.ap-south-1.amazonaws.com
 wyp.hyperseqk.icu
 x2brnw13qpjo4c.s3.ap-south-1.amazonaws.com
 x3u.eu
@@ -3157,6 +3150,7 @@ yuyytbexr3d3pq.s3.ap-northeast-1.amazonaws.com
 yy-1511015798.cos.ap-guangzhou.myqcloud.com
 z-token.vercel.app
 zagpz.icu
+zamilgroups.com
 zbvision.com
 zelario-env.vercel.app
 zenithsgroupadvisor.com
